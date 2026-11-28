@@ -1,5 +1,3 @@
-# strings and collections 
-
 # LISTS - is ordered and mutable 
 subjects = ["Math", "Science", "English", "Math"]
 
@@ -23,6 +21,3 @@ print("After updating:", subjects)
 
 # display number of subjects
 print("Total subjects:", len(subjects))
-
-
-# TUPLES
